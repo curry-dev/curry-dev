@@ -1,6 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="The Data Notebook — Hello, I am Devankshi. Data engineer, software developer, curious human." />
-
-> *Turning bugs into features since 1876. (This is my second life.)*
+<img src="assets/hero.svg" width="100%" alt="Hello, I am Devankshi. Data engineer, software developer." />
 
 I build data pipelines, analytical models and software applications. My work spans cloud data engineering, analytics, automation, full-stack development and a few more experimental corners of software.
 
