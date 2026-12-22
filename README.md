@@ -72,11 +72,17 @@ Browse my projects by technology. Data engineering and analytics come first, fol
 </details>
 
 <details>
-<summary><img src="assets/icon-6.svg" width="22" height="22" alt="" /> &nbsp; <strong>Databricks</strong> &nbsp; · &nbsp; 1 project</summary>
+<summary><img src="assets/icon-6.svg" width="22" height="22" alt="" /> &nbsp; <strong>Databricks</strong> &nbsp; · &nbsp; 7 projects</summary>
 
 | Project | What I explored | Technology stack |
 | :--- | :--- | :--- |
 | [Databricks Data Engineering Labs](https://github.com/curry-dev/databricks-data-engineering-labs) | Standalone practice examples for batch processing, Auto Loader, Delta MERGE and Lakeflow quality expectations. | Databricks · PySpark · Delta Lake · SQL |
+| [Unity Catalog Governance Lab](https://github.com/curry-dev/databricks-unity-catalog-governance-lab) | Unity Catalog storage governance, external volumes, managed tables, Auto Loader and Delta table operations. | Databricks · Unity Catalog · ADLS Gen2 · PySpark · Delta Lake |
+| [Delta Lake Transaction Log Labs](https://github.com/curry-dev/delta-lake-transaction-log-labs) | Delta transaction log internals, schema evolution, MERGE, Change Data Feed, deletion vectors and optimization. | Delta Lake · Databricks · PySpark · Spark SQL |
+| [Lakeflow Declarative Pipelines Lab](https://github.com/curry-dev/lakeflow-declarative-pipelines-lab) | Streaming tables, materialized views, quality expectations, AUTO CDC and SCD Type 1/2 using synthetic order events. | Databricks · Lakeflow · PySpark · Delta Lake |
+| [Lakeflow Jobs Orchestration Lab](https://github.com/curry-dev/lakeflow-jobs-orchestration-lab) | Parameterized tasks, dependencies, If/Else conditions, For Each processing and recovery patterns. | Databricks · Lakeflow Jobs · PySpark · Delta Lake |
+| [SQL Warehouse & AI/BI Genie Analytics](https://github.com/curry-dev/databricks-sql-warehouse-genie-analytics) | Retail warehouse star schema, governed SQL models, validation queries and a planned Genie integration. | Databricks SQL · Unity Catalog · Delta Lake · AI/BI Genie |
+| [Databricks Asset Bundles CI/CD Lab](https://github.com/curry-dev/databricks-asset-bundles-cicd-lab) | Multi-environment declarative deployments, Jobs, GitHub Actions and local testing. | Databricks Asset Bundles · GitHub Actions · PySpark · CI/CD |
 
 </details>
 
